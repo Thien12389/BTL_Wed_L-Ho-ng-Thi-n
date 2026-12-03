@@ -379,12 +379,6 @@ Log cho thấy toàn bộ các bước kiểm tra đều **PASS**: phân giải 
 
 ![Kết quả truy cập qua tên miền](https://github.com/user-attachments/assets/572a87ce-f2cc-44b4-8fa8-08c00d6b9e97)
 
-**Website 1** – [https://web1.le-do-hoang-thien.id.vn](https://web1.le-do-hoang-thien.id.vn)
-
-> **Cần thêm ảnh:** mở `https://web1.le-do-hoang-thien.id.vn` trên trình duyệt, kéo ảnh vào đây (xóa dòng này).
-
-**Website 2** – [https://web2.le-do-hoang-thien.id.vn](https://web2.le-do-hoang-thien.id.vn)
-
 > **Cần thêm ảnh:** mở `https://web2.le-do-hoang-thien.id.vn` trên trình duyệt, kéo ảnh vào đây (xóa dòng này).
 
 Hai tên miền khác nhau cùng đi qua một tunnel, một Nginx nhưng hiển thị hai website khác nhau, chứng minh cơ chế Virtual Host và Cloudflare Tunnel hoạt động đúng như thiết kế.
@@ -677,9 +671,8 @@ Toàn bộ dữ liệu được chèn vào trang mà không cần tải lại tr
 
 Bấm nút **Tai du lieu**, trang hiển thị trạng thái `ok` cùng thông điệp `Lay du lieu thanh cong tu MariaDB` và bảng danh sách sinh viên. Dữ liệu trùng khớp hoàn toàn với dữ liệu đã thêm vào MariaDB ở mục 2.2. Frontend không phải sửa dòng nào khi chuyển từ giai đoạn 1 sang giai đoạn 2, cho thấy lợi ích của việc tách tầng qua API.
 
-> **Cần thêm ảnh:** Website 1 hiển thị `tu MariaDB` (khoảng 4:17). Xóa dòng này và kéo ảnh vào đây.
+<img width="1920" height="1080" alt="1796289473333_185430250736224933_8779522501043926240_f38ab370f80b70f7aa9eedca267db73c" src="https://github.com/user-attachments/assets/54956c34-e311-4b7e-a47d-4136786a10c0" />
 
-> **Cần thêm ảnh:** mở `https://web1.le-do-hoang-thien.id.vn`, bấm **Tai du lieu**. Xóa dòng này và kéo ảnh vào đây.
 
 ### 2.8. Kiểm thử hệ thống
 
